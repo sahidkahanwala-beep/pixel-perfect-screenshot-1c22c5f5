@@ -18,7 +18,7 @@ A single, corporate-grade landing page for TGM (St Asaph, North Wales) following
 Mobile sticky bar: Call | WhatsApp | Quote.
 
 ## Photos
-The brief's photos (logo, t-01…t-04, tier-01…03, room-before/01/02, fence-before/after, path-01) are not in the project yet. They will be uploaded and stored as project assets; until then, sections are built to accept them.
+All 15 uploaded photos and the logo are stored as project assets and used exactly where the brief places them. The extra front-before.jpg is kept in reserve (not placed, since the brief doesn't mention it). The logo also becomes the browser-tab icon.
 
 ## Quote form delivery
 Submissions saved in Lovable Cloud (with photo storage) and emailed to tgmgroundworks96@gmail.com.
