@@ -61,7 +61,7 @@ export function CaseStudies() {
           onTouchEnd={(e) => { const s = touch.current; const x = e.changedTouches[0]?.clientX; if (s !== null && x !== undefined && Math.abs(x - s) > 50) go(x < s ? 1 : -1); touch.current = null; }}>
           <div className="lg:col-span-7">
             <button type="button" onClick={() => setGallery(true)} className="block w-full overflow-hidden" aria-label={`Open ${cs.title} gallery`}>
-              <img src={main.src} alt={main.alt} loading="lazy" className="aspect-[4/3] w-full object-cover transition-transform duration-1000 hover:scale-[1.02]" />
+              <img src={main.src} alt={main.alt} className="aspect-video w-full object-cover transition-transform duration-1000 hover:scale-[1.02]" />
             </button>
             {cs.images.length > 1 && (
               <div className="mt-4 grid grid-cols-4 gap-3">

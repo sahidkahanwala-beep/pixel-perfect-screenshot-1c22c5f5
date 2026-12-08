@@ -55,7 +55,7 @@ export function Statement() {
         <div className="mt-12">
           <div className="relative aspect-[4/3] overflow-hidden md:aspect-[21/9]">
             {STRIP.map((s, n) => (
-              <img key={s.src} src={s.src} alt={s.alt} loading="lazy" className="absolute inset-0 size-full object-cover transition-opacity duration-1000" style={{ opacity: n === idx ? 1 : 0 }} />
+              <img key={s.src} src={s.src} alt={s.alt} loading={n === 0 ? "lazy" : "eager"} className="absolute inset-0 size-full object-cover transition-opacity duration-1000" style={{ opacity: n === idx ? 1 : 0 }} />
             ))}
           </div>
           <div className="mt-5 flex items-center justify-between label text-mist-deep">

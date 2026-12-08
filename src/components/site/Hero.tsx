@@ -19,7 +19,7 @@ export function Hero() {
       {SLIDES.map((s, n) => (
         <div key={s.src} className="absolute inset-0 transition-opacity duration-[1800ms]" style={{ opacity: n === i ? 1 : 0 }} aria-hidden={n !== i}>
           <img src={s.src} alt={s.alt} className={n === i ? "size-full object-cover animate-kenburns" : "size-full object-cover"}
-            fetchPriority={n === 0 ? "high" : "low"} loading={n === 0 ? "eager" : "lazy"} />
+            fetchPriority={n === 0 ? "high" : "low"} loading="eager" />
         </div>
       ))}
       <div aria-hidden className="pointer-events-none absolute -inset-1/2 opacity-25 mix-blend-soft-light animate-wash" style={{ background: "var(--gradient-wash)" }} />
