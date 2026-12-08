@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- One-page site: sections live in src/components/site/, content data in src/lib/site-data.ts. Why: copy and photos change in one place.
+- Brand colours are tokens in src/styles.css (onyx, bronze, bronze-deep, limestone, slate, mist, mist-deep); use bronze-deep/mist-deep on Limestone for AA contrast.
+- Map uses maplibre-gl with OpenFreeMap dark style, lazy-loaded behind ClientOnly. Why: CARTO tiles now need a key; maplibre breaks SSR.
+- Quote form posts FormData to submitQuote (src/lib/quote.functions.ts), which stores rows in quote_requests and photos in the private quote-photos bucket via the admin client. Why: visitors get no table access.

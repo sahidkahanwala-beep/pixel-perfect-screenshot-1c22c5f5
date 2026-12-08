@@ -2,7 +2,7 @@ import type { ReactNode, ElementType } from "react";
 import { cn } from "@/lib/utils";
 import { useInView } from "./use-in-view";
 
-export function Reveal({ children, className, as: Tag = "div" }: { children: ReactNode; className?: string; as?: ElementType }) {
+export function Reveal({ children, className, as: Tag = "div" }: { children: ReactNode; className?: string | undefined; as?: ElementType }) {
   const { ref, inView } = useInView<HTMLDivElement>(0.15);
   return <Tag ref={ref} className={cn(className, inView && "in-view")}>{children}</Tag>;
 }
