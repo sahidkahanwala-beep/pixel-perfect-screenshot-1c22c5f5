@@ -34,3 +34,4 @@ use the editor.
 - Brand colours are tokens in src/styles.css (onyx, bronze, bronze-deep, limestone, slate, mist, mist-deep); use bronze-deep/mist-deep on Limestone for AA contrast.
 - Map uses maplibre-gl with OpenFreeMap dark style, lazy-loaded behind ClientOnly. Why: CARTO tiles now need a key; maplibre breaks SSR.
 - Quote form posts FormData to submitQuote (src/lib/quote.functions.ts), which stores rows in quote_requests and photos in the private quote-photos bucket via the admin client. Why: visitors get no table access.
+- Tailwind custom breakpoint 'desk' (1100px) is defined in src/styles.css @theme; combine as md:max-desk: for tablet-only styles because desk: does not reliably override md:. Headline line-height goes in the text-size modifier (text-[..]/[0.98]) since cn() drops leading-* next to text-*.

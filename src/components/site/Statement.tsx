@@ -41,11 +41,11 @@ export function Statement() {
         <div className="grid w-full min-w-0 grid-cols-12 gap-x-5 gap-y-12 md:gap-x-8">
           <p className="label col-span-12 text-bronze-deep">[ About TGM ]</p>
           <TwoWeight strong="One team." soft="Every stage of your garden."
-            wrapperClassName="col-span-12 xl:col-span-7 self-end"
-            className="font-display [font-stretch:125%] tracking-[-0.02em] leading-[0.98] text-[clamp(36px,9vw,52px)] md:text-[clamp(44px,5.2vw,96px)]" />
-          <Reveal className="col-span-12 grid min-w-0 grid-cols-1 self-end md:grid-cols-3 xl:col-span-4 xl:col-start-9 xl:grid-cols-1">
+            wrapperClassName="col-span-12 desk:col-span-7 self-end"
+            className="font-display [font-stretch:125%] tracking-[-0.02em] text-[clamp(36px,9vw,52px)]/[0.98] md:text-[clamp(44px,5.2vw,96px)]/[0.98]" />
+          <Reveal className="col-span-12 grid min-w-0 grid-cols-1 self-end md:max-desk:grid-cols-3 desk:col-span-4 desk:col-start-9">
             {[{ n: 6, s: "", l: "Core services" }, { n: 8, s: "+", l: "Towns covered" }, { n: 1, s: "", l: "Team, start to finish" }].map((x, k) => (
-              <div key={x.l} className={"fade-up min-w-0 border-mist/30 py-5 " + (k ? "border-t md:border-t-0 md:border-l md:pl-8 xl:border-l-0 xl:border-t xl:pl-0" : "md:pr-8 xl:pr-0")}>
+              <div key={x.l} className={"fade-up min-w-0 border-mist/30 py-5 " + (k ? "border-t md:max-desk:border-t-0 md:max-desk:border-l md:max-desk:pl-8" : "md:max-desk:pr-8")}>
                 <div className="font-extrabold leading-none text-bronze-deep [font-stretch:125%] text-[clamp(48px,6vw,80px)]"><CountUp to={x.n} suffix={x.s} /></div>
                 <div className="label mt-3 text-mist-deep">{x.l}</div>
               </div>

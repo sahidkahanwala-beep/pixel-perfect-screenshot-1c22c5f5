@@ -16,11 +16,13 @@ export function Quote() {
   return (
     <section id="quote" className="relative bg-onyx text-limestone section-pad">
       <LevelLine className="absolute inset-x-0 top-0" />
-      <div className="wrap grid gap-14 lg:grid-cols-12">
-        <div className="lg:col-span-5">
+      <div className="wrap grid min-w-0 gap-14 lg:grid-cols-12 lg:gap-x-8">
+        <div className="min-w-0 lg:col-span-12">
           <p className="label mb-6 text-bronze">[ Free quote ]</p>
-          <TwoWeight strong="Let's build" soft="your outdoor space." className="display-md" />
-          <dl className="mt-14 border-t border-border">
+          <TwoWeight strong="Let's build" soft="your outdoor space." wrapperClassName="lg:max-w-[66%]" className="display-md" />
+        </div>
+        <div className="min-w-0 lg:col-span-5">
+          <dl className="border-t border-border">
             {[
               ["Phone", <a key="p" href={PHONE_HREF} className="hover:text-bronze">{PHONE}</a>],
               ["WhatsApp", <a key="w" href={WHATSAPP} target="_blank" rel="noreferrer" className="hover:text-bronze">Message us</a>],
@@ -34,7 +36,7 @@ export function Quote() {
             ))}
           </dl>
         </div>
-        <div className="bg-slate p-6 md:p-10 lg:col-span-7">
+        <div className="min-w-0 bg-slate p-6 md:p-10 lg:col-span-7">
           {done ? (
             <div className="flex min-h-[420px] flex-col justify-center">
               <p className="label text-bronze">[ Received ]</p>

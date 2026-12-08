@@ -10,10 +10,12 @@ export function Areas() {
   return (
     <section id="areas" className="relative bg-onyx text-limestone section-pad">
       <LevelLine className="absolute inset-x-0 top-0" />
-      <div className="wrap grid gap-12 lg:grid-cols-12">
-        <div className="lg:col-span-5">
+      <div className="wrap grid min-w-0 gap-12 lg:grid-cols-12 lg:gap-x-8">
+        <div className="min-w-0 lg:col-span-12">
           <p className="label mb-6 text-bronze">[ Areas we cover ]</p>
-          <TwoWeight strong="Based in St Asaph." soft="Working across the coast." className="display-md mb-12" />
+          <TwoWeight strong="Based in St Asaph." soft="Working across the coast." wrapperClassName="lg:max-w-[66%]" className="display-md" />
+        </div>
+        <div className="min-w-0 lg:col-span-5">
           <ol className="border-t border-border">
             {TOWNS.map((t, i) => (
               <li key={t.name} onMouseEnter={() => setActive(i)} onMouseLeave={() => setActive(null)}
