@@ -60,4 +60,34 @@ export const CASE_STUDIES: CaseStudy[] = [
     tag: "[ 05 ] Hard landscaping", title: "Porcelain Garden Path",
     story: "A new light porcelain path laid through an established garden, edged cleanly to the borders so the planting sits right up to it. Simple, precise and built to last.",
     facts: ["Light porcelain paving", "Clean border edging", "Laid through existing garden"],
-    images:
+    images: [IMG.path01],
+  },
+];
+
+export const SERVICES = [
+  { title: "Porcelain & Stone Patios", line: "Precision-laid patios on properly prepared bases.", bullets: ["Porcelain, sandstone & slate", "Sub-base & drainage falls", "Steps, copings & edging"], img: IMG.t04 },
+  { title: "Outdoor Living & Pergolas", line: "Spaces built for long evenings outside.", bullets: ["Timber gazebos & pergolas", "Outdoor kitchens", "Seating walls & lighting"], img: IMG.t03 },
+  { title: "Decking & Retaining Walls", line: "Turning slopes into usable levels.", bullets: ["Composite & timber decking", "Timber & rendered retaining", "Built-in steps"], img: IMG.tier01 },
+  { title: "Fencing & Gates", line: "Boundaries that stay straight.", bullets: ["Slatted & panel fencing", "Post-and-rail & stock netting", "Field & pedestrian gates"], img: IMG.fenceAfter },
+  { title: "Garden Buildings & Bases", line: "Solid foundations for rooms and sheds.", bullets: ["Site clearance & levelling", "Concrete & slab bases", "Garden room installs"], img: IMG.room02 },
+  { title: "Groundworks & Drainage", line: "The work underneath that makes it last.", bullets: ["Excavation & muck-away", "Drainage & soakaways", "Paths & hard landscaping"], img: IMG.path01 },
+];
+
+export const TOWNS: { name: string; lat: number; lng: number; base?: boolean }[] = [
+  { name: "St Asaph", lat: 53.2578, lng: -3.4419, base: true },
+  { name: "Rhyl", lat: 53.3193, lng: -3.4916 },
+  { name: "Prestatyn", lat: 53.3374, lng: -3.4072 },
+  { name: "Denbigh", lat: 53.1844, lng: -3.4180 },
+  { name: "Abergele", lat: 53.2847, lng: -3.5822 },
+  { name: "Colwyn Bay", lat: 53.2944, lng: -3.7268 },
+  { name: "Holywell", lat: 53.2747, lng: -3.2236 },
+  { name: "Mold", lat: 53.1680, lng: -3.1416 },
+];
+
+export const NAV = [
+  { label: "About", href: "#about" },
+  { label: "Projects", href: "#projects" },
+  { label: "Services", href: "#services" },
+  { label: "Areas", href: "#areas" },
+  { label: "Contact", href: "#quote" },
+];
